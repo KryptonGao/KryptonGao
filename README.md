@@ -62,7 +62,7 @@ These are a few of the things I’ve been building and learning through:
 </p>
 
 <p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gao-Chenkai" alt="Gao Chenkai's GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KryptonGao" alt="Gao Chenkai's GitHub contribution streak" />
 </p>
 
 ## Let’s connect
